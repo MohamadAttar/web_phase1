@@ -1,0 +1,26 @@
+[
+  {
+    "id": "r1",
+    "title": "Spaghetti Aglio e Olio",
+    "description": "A quick Italian pasta with garlic, olive oil, and chili.",
+    "ingredients": ["spaghetti","garlic","olive oil","chili flakes","parsley"]
+  },
+  {
+    "id": "r2",
+    "title": "Tomato Basil Soup",
+    "description": "Comforting soup made from ripe tomatoes and fresh basil.",
+    "ingredients": ["tomatoes","basil","onion","vegetable stock","cream"]
+  },
+  {
+    "id": "r3",
+    "title": "Chicken Tacos",
+    "description": "Seasoned shredded chicken in warm tortillas with toppings.",
+    "ingredients": ["chicken","tortillas","cumin","lime","cilantro"]
+  },
+  {
+    "id": "r4",
+    "title": "Banana Pancakes",
+    "description": "Fluffy pancakes with mashed banana — great for breakfast.",
+    "ingredients": ["flour","banana","milk","egg","baking powder"]
+  }
+]
